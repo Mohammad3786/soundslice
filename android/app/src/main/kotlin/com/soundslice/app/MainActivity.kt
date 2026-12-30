@@ -1,4 +1,4 @@
-package com.soundslice.soundslice
+package com.soundslice.app
 
 import io.flutter.embedding.android.FlutterActivity
 
